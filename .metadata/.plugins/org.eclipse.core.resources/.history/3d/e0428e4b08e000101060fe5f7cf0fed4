@@ -1,0 +1,5 @@
+package com.aslam.service;
+
+public interface StudentServ {
+
+}

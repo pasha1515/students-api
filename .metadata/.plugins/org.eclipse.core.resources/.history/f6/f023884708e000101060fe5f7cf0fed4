@@ -1,0 +1,5 @@
+package com.aslam.repo;
+
+public interface StudentRepo {
+
+}

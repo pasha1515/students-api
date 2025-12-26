@@ -1,0 +1,10 @@
+package com.aslam.entity;
+
+public class Student {
+
+	private int rollNo;
+	private String name;
+	private float percentage;
+	private String Branch;
+	
+}

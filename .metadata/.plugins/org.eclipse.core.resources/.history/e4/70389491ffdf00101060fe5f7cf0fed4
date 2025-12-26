@@ -1,0 +1,5 @@
+package com.aslam.entity;
+
+public class Student {
+
+}
